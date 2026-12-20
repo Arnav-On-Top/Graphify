@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Graphify</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Graphify</h1>
+    <p class="subtitle">Type a function and check its graphical representation</p>
+    <div class="container">
+        <h3>Enter your equation</h3>
+        <div class="input-area">
+            <input type="text" id="equation"
+            placeholder="Example: sin(x)">
+            <button onclick="drawGraph()">Plot Graph</button>
+        </div>
+        <p class="examples">
+            Try: x^2, sin(x), sqrt(x), abs(x), log(x), 2*x+3.
+            Range Of Graph is -15 to +15 units only in calculation
+        </p>
+        <p class="note">
+            For Trigonometric functions use radians.
+        </p>
+        <div class="history-area">
+            <label>Equation History:</label>
+            <select id="history" onchange="loadHistory()">
+                <option value="">Select previous equation</option>
+            </select>
+        </div>
+        <canvas id="graph" width="600" height="400"></canvas>
+        <div class="graph-buttons">
+            <button onclick="clearGraph()">Clear All</button>
+            <button onclick="exportPNG()">Export as PNG</button>
+            <button onclick="exportCSV()">Export as CSV</button>
+            <button onclick="toggleDarkMode()">Dark Mode</button>
+            <button onclick="resetZoom()">Reset Zoom</button>
+        </div>
+        <div class="tools">
+            <h2>Graph Analysis</h2>
+            <div class="tool-box">
+                <h3>Function Evaluation</h3>
+                <label>Enter X value:</label>
+                <input type="number" id="functionX" value="2">
+                <button onclick="evaluateFunction()">Calculate f(x)</button>
+                <div id="functionResult" class="result">Function value will appear here</div>
+            </div>
+            <div class="tool-box">
+                <h3>Tangent Line</h3>
+                <label>Enter X value:</label>
+                <input type="number" id="tangentX" value="1">
+                <button onclick="drawTangent()">Draw Tangent</button>
+                <div id="tangentResult" class="result">Tangent information will appear here</div>
+            </div>
+            <div class="tool-box">
+                <h3>Maximum and Minimum Points</h3>
+                <button onclick="findMaxMin()">
+                    Find Maximum and Minimum
+                </button>
+                <div id="maxMinResult" class="result">Maximum and minimum points will appear here</div>
+            </div>
+            <div class="tool-box">
+                <h3>Roots and Intercepts</h3>
+                <button onclick="findRoots()">
+                    Find Roots
+                </button>
+                <div id="rootResult" class="result">
+                    Roots will appear here.
+                </div>
+            </div>
+            <div class="tool-box">
+                <h3>Slope Calculator</h3>
+                <label>Enter X value:</label>
+                <input type="number" id="slopeX" value="1">
+                <button onclick="calculateSlope()">
+                    Calculate Slope
+                </button>
+                <div id="slopeResult" class="result">
+                    Slope will appear here.
+                </div>
+            </div>
+            <div class="tool-box">
+                <h3>Area Under Curve</h3>
+                <label>Starting X value:</label>
+                <input type="number" id="startX" value="0">
+                <label>Ending X value:</label>
+                <input type="number" id="endX" value="5">
+                <button onclick="calculateArea()">
+                    Calculate Area
+                </button>
+                <div id="areaResult" class="result">
+                    Area will appear here.
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, lightblue, lavender);
+    text-align: center;
+    margin: 0;
+    padding: 30px 15px;
+}
+h1 {
+    color: indigo;
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+.subtitle {
+    color: dimgray;
+    margin-bottom: 30px;
+}
+.container {
+    background-color: white;
+    max-width: 750px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+h2, h3 {
+    color: indigo;
+}
+.input-area {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+input {
+    padding: 12px;
+    width: 230px;
+    font-size: 16px;
+    border: 2px solid lightgray;
+    border-radius: 8px;
+    outline: none;
+    box-sizing: border-box;
+}
+input:focus {
+    border-color: slateblue;
+}
+button {
+    padding: 12px 22px;
+    background: linear-gradient(135deg, slateblue, royalblue);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 15px;
+    margin: 5px;
+}
+button:hover {
+    opacity: 0.85;
+}
+.examples {
+    color: gray;
+    font-size: 13px;
+    margin-top: 18px;
+}
+.note {
+    color: gray;
+    font-size: 12px;
+}
+canvas {
+    margin-top: 15px;
+    border-radius: 10px;
+    border: 1px solid lightgray;
+    background-color: white;
+    max-width: 100%;
+}
+.tools {
+    margin-top: 30px;
+}
+.tool-box {
+    background: ghostwhite;
+    padding: 20px;
+    margin-top: 18px;
+    border-radius: 12px;
+    border: 1px solid lavender;
+}
+.tool-box input {
+    display: block;
+    margin: 10px auto;
+}
+.result {
+    background: white;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 8px;
+    color: indigo;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+.footer {
+    color: darkgray;
+    font-size: 12px;
+    margin-top: 25px;
+}
+@media(max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+    h1 {
+        font-size: 28px;
+    }
+    canvas {
+        height: auto;
+    }
+    input {
+        width: 100%;
+    }
+    .input-area {
+        flex-direction: column;
+    }
+}
+.history-area {
+    margin-top: 15px;
+}
+.history-area label {
+    display: block;
+    margin-bottom: 8px;
+    color: indigo;
+    font-weight: bold;
+}
+select {
+    padding: 12px;
+    width: 260px;
+    max-width: 100%;
+    border: 2px solid lightgray;
+    border-radius: 8px;
+    font-size: 15px;
+}
+.graph-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 15px;
+}
+body.dark-mode {
+    background: #171725;
+    color: white;
+}
+body.dark-mode .container {
+    background: midnightblue;
+    color: white;
+}
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3 {
+    color: thistle;
+}
+body.dark-mode .subtitle,
+body.dark-mode .examples,
+body.dark-mode .note {
+    color: lightgray;
+}
+body.dark-mode .tool-box {
+    background: darkslateblue;
+    border-color: slategray;
+}
+body.dark-mode .result {
+    background: midnightblue;
+    color: lavender;
+}
+body.dark-mode input,
+body.dark-mode select {
+    background: darkslategray;
+    color: white;
+    border-color: slategray;
+}
+body.dark-mode canvas {
+    background: midnightblue;
+    border-color: slategray;
+}
+canvas {
+    cursor: crosshair;
+    touch-action: none;
+}
